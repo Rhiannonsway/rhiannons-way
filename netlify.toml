@@ -3,3 +3,7 @@
 
 [[plugins]]
   package = "@netlify/plugin-functions-install-core"
+
+# Check for newly published classes every hour and email members
+[functions."notify-new-classes"]
+  schedule = "@hourly"
