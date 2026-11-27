@@ -127,7 +127,7 @@ function text(v, unsubUrl) {
 function html(v, unsubUrl) {
   const meta = [esc(v.category), minutes(v.duration_seconds)].filter(Boolean).join(' &middot; ');
   const thumb = v.thumbnail_url
-    ? `<tr><td style="padding:0 32px;"><a href="${SITE}/on-demand/library/"><img src="${esc(v.thumbnail_url)}" alt="${esc(v.title)}" width="496" style="display:block;width:100%;max-width:496px;height:auto;border-radius:12px;border:0;" /></a></td></tr>`
+    ? `<tr><td style="padding:0 32px;"><a href="${SITE}/on-demand/library/"><img src="${SITE}/.netlify/functions/class-thumb?v=${encodeURIComponent(v.id)}" alt="${esc(v.title)}" width="496" style="display:block;width:100%;max-width:496px;height:auto;border-radius:12px;border:0;" /></a></td></tr>`
     : '';
   return `<!DOCTYPE html>
 <html><body style="margin:0;padding:0;background:#faf8f4;">
