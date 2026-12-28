@@ -216,6 +216,11 @@ function welcomeText(firstName) {
     '',
     "2 to 3 new classes land every month, so there's always something fresh to try.",
     '',
+    'How to play on your TV:',
+    '- Chromecast or Google TV: watch in Chrome on a laptop or Android phone, then tap the cast icon in the player controls and pick your TV.',
+    '- Apple TV or AirPlay TVs: on an iPhone, iPad or Mac in Safari, tap the AirPlay icon in the player, or use Screen Mirroring from Control Center.',
+    '- Any other smart TV: most have a web browser, so you can log in at rhiannonsway.com/on-demand there. An HDMI cable from your laptop works too.',
+    '',
     "Got a question or stuck on anything? Just reply to this email, I read every message. And if you try a class, tag @rhiannons_way so I can see you moving!",
     '',
     'Rhi x',
@@ -247,6 +252,14 @@ function welcomeHtml(firstName) {
     </ol>
     <p style="margin:0 0 24px;">2 to 3 new classes land every month, so there's always something fresh to try.</p>
     <p style="margin:0 0 28px;"><a href="https://rhiannonsway.com/on-demand/login/" style="display:inline-block;background:#c7756d;color:#ffffff;text-decoration:none;padding:12px 26px;border-radius:30px;font-size:14px;">Open the class library</a></p>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 24px;background:#e8efe6;border-radius:12px;">
+      <tr><td style="padding:18px 20px;font-size:14px;line-height:1.6;">
+        <p style="margin:0 0 8px;font-weight:bold;color:#3f5e4f;">How to play on your TV</p>
+        <p style="margin:0 0 6px;"><strong>Chromecast or Google TV:</strong> watch in Chrome on a laptop or Android phone, then tap the cast icon in the player controls and pick your TV.</p>
+        <p style="margin:0 0 6px;"><strong>Apple TV or AirPlay TVs:</strong> on an iPhone, iPad or Mac in Safari, tap the AirPlay icon in the player, or use Screen Mirroring from Control Center.</p>
+        <p style="margin:0;"><strong>Any other smart TV:</strong> most have a web browser, so you can log in at rhiannonsway.com/on-demand there. An HDMI cable from your laptop works too.</p>
+      </td></tr>
+    </table>
     <p style="margin:0 0 16px;">Got a question or stuck on anything? Just reply to this email, I read every message. And if you try a class, tag <a href="https://instagram.com/rhiannons_way" style="color:#c7756d;">@rhiannons_way</a> so I can see you moving!</p>
     <p style="margin:0 0 28px;font-family:Georgia,serif;font-style:italic;font-size:20px;color:#3f5e4f;">Rhi x</p>
   </td></tr>
