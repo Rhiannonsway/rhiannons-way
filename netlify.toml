@@ -7,3 +7,7 @@
 # Check for newly published classes every hour and email members
 [functions."notify-new-classes"]
   schedule = "@hourly"
+
+# Send a one-off "still want to join?" email 24 hours after an unfinished sign-up
+[functions."join-reminder"]
+  schedule = "@hourly"
